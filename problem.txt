@@ -1,0 +1,9 @@
+String problems
+
+1.count vowels
+
+2.reverse string
+
+3.check palindrome
+
+4.find length without .length
